@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Podstawowe Meta Tagi -->
+    <title>Paweł Składanowski | QA Tester & Front-End Developer</title>
+    <meta name="description" content="Portfolio i CV Pawła Składanowskiego. Aspirujący QA Tester i Junior Front-End Developer z doświadczeniem w testowaniu manualnym, HTML5, CSS3, JS oraz standardach WCAG.">
+    <meta name="keywords" content="Paweł Składanowski, QA Tester, Front-End Developer, Testowanie manualne, WCAG, HTML, CSS, JavaScript, Rzeszów, Portfolio">
+    <meta name="author" content="Paweł Składanowski">
+    <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="9f3f4d30355d8790">
+
+    <!-- Ikony i Mapy Strony -->
+    <link rel="shortcut icon" href="pablologo.ico" type="image/x-icon">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+
+    <!-- Open Graph (LinkedIn / Social Media) -->
+    <meta property="og:title" content="Paweł Składanowski | QA Tester & Front-End Developer">
+    <meta property="og:description" content="CV i Portfolio online. Zobacz moje projekty z zakresu testowania, tworzenia stron i dostępności cyfrowej.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://new-portfolio-hazel-nine.vercel.app/">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Biblioteki CSS & Style -->
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Paweł Składanowski",
+      "jobTitle": "QA Tester / Front-End Developer",
+      "url": "https://new-portfolio-hazel-nine.vercel.app/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rzeszów",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://github.com/skladanowski01",
+        "https://www.linkedin.com/in/skladanowski"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p>Ta strona korzysta z plików cookies. <a target="_blank" href="https://pomoc.home.pl/baza-wiedzy/czym-wlasciwie-sa-pliki-cookies-ciasteczka-w-przegladarce">Dowiedz się więcej</a></p>
+            <div class="cookie-buttons">
+                <button id="cookie-accept" class="btn-cookie btn-accept">Akceptuję</button>
+                <button id="cookie-reject" class="btn-cookie btn-reject">Odrzuć</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">e-pablo.pl</span>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Otwórz menu nawigacji" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#about">O mnie</a></li>
+                    <li><a href="#skills-projects">Umiejętności & Projekty</a></li>
+                    <li><a href="#experience-education">Doświadczenie & Edukacja</a></li>
+                    <li><a href="#photography">Fotografia</a></li>
+                    <li><a href="https://e-pablo.pl/google-ads.html" target="_blank" class="nav-cta-link" style="color: var(--accent-gold, #d4af37); font-weight: 600;">Oferta & Wycena ↗</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="smooth-wrapper">
+
+        <!-- SEKCJA 1: HERO -->
+        <section id="about" class="section section-1">
+            <div class="parallax-bg bg-1"></div>
+            <div class="geo-shapes">
+                <div class="shape shape-circle shape-1"></div>
+                <div class="shape shape-ring shape-2"></div>
+            </div>
+            <div class="content-box animate-item">
+                <span class="section-tag">Portfolio & CV</span>
+                <h1 class="main-title">Paweł Składanowski</h1>
+                <p class="subtitle">QA Tester & Junior Front-End Developer</p>
+                <p class="hero-summary">
+                    Połączenie estetyki designu z dbałością o najwyższą jakość kodu. 
+                    Specjalizuję się w testowaniu manualnym, tworzeniu responsywnych interfejsów (HTML5, CSS3, JS) 
+                    oraz wdrażaniu standardów dostępności cyfrowej WCAG.
+                </p>
+                <div class="hero-cta" style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <a href="#skills-projects" class="btn-artistic">Poznaj moje prace</a>
+                    <!-- Dodany przycisk przekierowujący -->
+                    <a href="https://e-pablo.pl/google-ads.html" class="btn-artistic" style="background: transparent; border: 1px solid var(--accent-gold, #d4af37); color: #ffffff;">Darmowa wycena ↗</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Przewiń w dół</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </section>
+
+        <!-- SEKCJA 2: SKILLS & PROJECTS -->
+        <section id="skills-projects" class="section section-2">
+            <div class="parallax-bg bg-2"></div>
+            <div class="geo-shapes">
+                <div class="shape shape-square shape-3"></div>
+                <div class="shape shape-circle shape-4"></div>
+            </div>
+            <div class="content-container">
+                <div class="section-header animate-item">
+                    <h2 class="section-title">Umiejętności & Projekty</h2>
+                    <p class="section-subtitle">Połączenie precyzji QA z kreacją Front-End</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="art-card animate-item">
+                        <div class="card-icon">01</div>
+                        <h3>Testowanie & Jakość (QA)</h3>
+                        <p>Testy manualne aplikacji webowych, weryfikacja UI/UX i RWD, tworzenie checklist kontrolnych oraz zgłaszanie błędów.</p>
+                    </div>
+
+                    <div class="art-card animate-item">
+                        <div class="card-icon">02</div>
+                        <h3>Front-End Development</h3>
+                        <p>Kodowanie w HTML5, CSS3 i JavaScript (ES6+). Tworzenie semantycznych, szybkich i dostępnych stron internetowych.</p>
+                    </div>
+
+                    <div class="art-card animate-item">
+                        <div class="card-icon">03</div>
+                        <h3>WCAG, Dostępność & UI/UX</h3>
+                        <p>Dbałość o standardy accessibility (A11y), optymalizację pod SEO oraz przemyślany, intuicyjny design dla użytkownika.</p>
+                    </div>
+
+                    <div class="art-card animate-item">
+                        <div class="card-icon">04</div>
+                        <h3>Indeksowanie & Obecność w Google</h3>
+                        <p>Wdrażanie struktur SEO i konfiguracja w Google Search Console oraz zakładanie i optymalizacja wizytówek w Google Business Profile.</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-highlight animate-item">
+                    <a href="https://new-portfolio-hazel-nine.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-portfolio-link">
+                        Zobacz wybrane projekty komercyjne i demo ↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKCJA 3: TIMELINE -->
+        <section id="experience-education" class="section section-3">
+            <div class="parallax-bg bg-3"></div>
+            <div class="geo-shapes">
+                <div class="shape shape-ring shape-5"></div>
+                <div class="shape shape-square shape-6"></div>
+            </div>
+            <div class="content-container">
+                <div class="section-header animate-item">
+                    <h2 class="section-title">Doświadczenie & Edukacja</h2>
+                    <p class="section-subtitle">Moja ścieżka zawodowa i fundamenty naukowe</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item animate-item">
+                        <div class="timeline-meta">06.2018 – 12.2019</div>
+                        <div class="timeline-content">
+                            <h3>Grafik Komputerowy – Kontrola Jakości</h3>
+                            <span class="company">Signum & Studiograff Pracownia Reklamy | Rzeszów</span>
+                            <ul>
+                                <li>Kontrola jakości i weryfikacja specyfikacji dla ponad 50 projektów komercyjnych.</li>
+                                <li>Skrócenie czasu weryfikacji o 15% dzięki autorskim checklistom.</li>
+                                <li>Projektowanie UI/UX i makiet wizualnych zgodnie z wytycznymi brandingu.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item animate-item">
+                        <div class="timeline-meta">10.2016 – 05.2019</div>
+                        <div class="timeline-content">
+                            <h3>Graphic Design (Studia w jęz. angielskim)</h3>
+                            <span class="company">Wyższa Szkoła Informatyki i Zarządzania w Rzeszowie</span>
+                            <p>Studia licencjackie skupione na kompozycji, estetyce mediów cyfrowych oraz komunikacji wizualnej.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item animate-item">
+                        <div class="timeline-meta">2023 – Obecnie</div>
+                        <div class="timeline-content">
+                            <h3>Certyfikaty & Rozwój Osobisty</h3>
+                            <span class="company">Codecademy & Samokształcenie</span>
+                            <p>Certyfikat HTML, CSS, Responsive Web Design. Intensywny rozwój w kierunku JS, testowania QA oraz standardów WCAG.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEKCJA 4: FOTOGRAFIA -->
+        <section id="photography" class="section section-4">
+            <div class="parallax-bg bg-4"></div>
+            <div class="geo-shapes">
+                <div class="shape shape-circle shape-7"></div>
+                <div class="shape shape-ring shape-8"></div>
+            </div>
+            <div class="content-container">
+                <div class="section-header animate-item">
+                    <h2 class="section-title">Zamiłowanie do Fotografii</h2>
+                    <p class="section-subtitle">Chwytanie światła, kadrów i niepowtarzalnych emocji</p>
+                </div>
+
+                <div class="photo-art-grid">
+                    <div class="photo-card animate-item card-tall">
+                        <div class="photo-placeholder photo-1">
+                            <div class="photo-overlay">
+                                <h4>Światło & Cień</h4>
+                                <p>Kompozycja w fotografii morskiej.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-card animate-item">
+                        <div class="photo-placeholder photo-2">
+                            <div class="photo-overlay">
+                                <h4>Geometria</h4>
+                                <p>Poszukiwanie symetrii.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-card animate-item">
+                        <div class="photo-placeholder photo-3">
+                            <div class="photo-overlay">
+                                <h4>Emocje w Kadrze</h4>
+                                <p>Naturalne chwile.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-card animate-item">
+                        <div class="photo-placeholder photo-4">
+                            <div class="photo-overlay">
+                                <h4>Architektura</h4>
+                                <p>W poszukiwaniu piękna.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-card animate-item">
+                        <div class="photo-placeholder photo-5">
+                            <div class="photo-overlay">
+                                <h4>Wielki & Piękny</h4>
+                                <p>Portret</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="photo-card animate-item">
+                        <div class="photo-placeholder photo-6">
+                            <div class="photo-overlay">
+                                <h4>Wzdłuż i wszeż.</h4>
+                                <p>Po prostu usiąść.</p>
+                            </div>
+                        </div>
+                    </div>                    
+                </div>
+
+                <div class="photo-quote animate-item">
+                    <blockquote>
+                        "Fotografia jest dla mnie przedłużeniem oka QA – uczy uważności na najmniejsze detale, kompozycję i światło, które potem przenoszę do projektowania interfejsów."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-container">
+                <h2 class="footer-title">Porozmawiajmy</h2>
+                <div class="footer-contacts">
+                    <a href="mailto:pawel.skladanowski01@gmail.com" class="footer-link">✉ pawel.skladanowski01@gmail.com</a>
+                    <a href="tel:+48536528948" class="footer-link">📞 +48 536 528 948</a>
+                    <a href="https://www.linkedin.com/in/skladanowski" target="_blank" rel="noopener noreferrer" class="footer-link">🔗 LinkedIn</a>
+                    <a href="https://github.com/skladanowski01" target="_blank" rel="noopener noreferrer" class="footer-link">💻 GitHub</a>
+                </div>
+                <p class="footer-copyright">© Paweł Składanowski. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Skrypty -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

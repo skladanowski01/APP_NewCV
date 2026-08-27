@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paweł Składanowski | Tworzenie Stron Internetowych & Testowanie QA</title>
+    <meta name="description" content="Szukasz responsywnej strony WWW zoptymalizowanej pod SEO i WCAG lub potrzebujesz wsparcia QA? Skontaktuj się i otrzymaj bezpłatną wycenę.">
+    
+    <link rel="shortcut icon" href="pablologo.ico" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Style główne oraz dedykowane pod Google Ads -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .landing-hero {
+            padding-top: 140px;
+            padding-bottom: 60px;
+            min-height: auto;
+        }
+        .landing-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: start;
+        }
+        .landing-form-card {
+            background: var(--card-bg-hover, #1a1d24);
+            border: 1px solid var(--border-light, rgba(255,255,255,0.1));
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-muted-1, #a0a0a0);
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--border-light, rgba(255,255,255,0.15));
+            background: rgba(18, 20, 24, 0.8);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: var(--accent-gold, #d4af37);
+        }
+        .btn-submit {
+            width: 100%;
+            padding: 14px;
+            background: var(--accent-gold, #d4af37);
+            color: #121418;
+            border: none;
+            border-radius: 35px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-submit:hover {
+            background: #ffffff;
+            transform: translateY(-2px);
+        }
+        .btn-submit:disabled {
+            background: #555555;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .trust-badges {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #8df0a5;
+            background: rgba(141, 240, 165, 0.1);
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid rgba(141, 240, 165, 0.2);
+        }
+        .benefits-list {
+            list-style: none;
+            margin: 25px 0;
+            padding: 0;
+        }
+        .benefits-list li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+        .benefits-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold, #d4af37);
+            font-weight: bold;
+        }
+        
+        #form-message {
+            margin-top: 20px;
+            padding: 14px 18px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-align: center;
+            line-height: 1.4;
+            display: none;
+        }
+        #form-message.error {
+            display: block !important;
+            background-color: rgba(255, 107, 107, 0.2);
+            color: #ff6b6b;
+            border: 1px solid #ff6b6b;
+        }
+
+        @media (max-width: 992px) {
+            .landing-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">e-pablo.pl</span>
+            <a href="tel:+48536528948" class="btn-artistic" style="padding: 8px 20px; font-size: 0.8rem;">📞 Zadzwoń teraz</a>
+        </div>
+    </header>
+
+    <main id="smooth-wrapper">
+        <section class="section section-1 landing-hero">
+            <div class="parallax-bg bg-1"></div>
+            <div class="content-container">
+                <div class="landing-grid">
+                    
+                    <!-- Nagłówek i zalety -->
+                    <div class="content-box">
+                        <span class="section-tag">Front-End Developer & QA Tester</span>
+                        <h1 class="main-title" style="font-size: 3rem;">Nowoczesne Strony WWW & Dbałość o Jakość</h1>
+                        <p class="subtitle" style="font-size: 1.5rem;">Przekształcam wizje w szybkie, responsywne i bezbłędne serwisy internetowe.</p>
+                        
+                        <p class="hero-summary">
+                            Szukasz specjalisty, który zadba zarówno o estetyczny kod, responsywność (RWD), jak i gruntowne testy manualne przed publikacją? Zapewniam kompleksowe wykonanie z dbałością o standardy WCAG oraz SEO.
+                        </p>
+
+                        <ul class="benefits-list">
+                            <li><strong>Szybki czas realizacji:</strong> Działam sprawnie i terminowo.</li>
+                            <li><strong>Optymalizacja SEO i WCAG:</strong> Strony dostępne i dobrze widoczne w Google.</li>
+                            <li><strong>Gwarancja jakości QA:</strong> Skrupulatne testowanie interfejsu na różnych urządzeniach.</li>
+                            <li><strong>Indywidualne podejście:</strong> Rozwiązania dopasowane dokładnie do Twoich potrzeb.</li>
+                        </ul>
+
+                        <div class="trust-badges">
+                            <span class="badge">✓ Rzeszów / Zdalnie</span>
+                            <span class="badge">✓ Dostępność WCAG</span>
+                            <span class="badge">✓ Testy QA</span>
+                        </div>
+                    </div>
+
+                    <!-- Formularz Kontaktowy -->
+                    <div class="landing-form-card">
+                        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 10px; text-align: center;">Darmowa Wycena</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted-1, #a0a0a0); text-align: center; margin-bottom: 25px;">Wypełnij formularz – odpowiem w ciągu 24 godzin.</p>
+                        
+                        <form id="ads-contact-form">
+                            <div class="form-group">
+                                <label for="name">Imię i Nazwisko / Firma</label>
+                                <input type="text" id="name" name="name" placeholder="np. Jan Kowalski" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Adres E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="jan@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Numer Telefonu</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+48 000 000 000">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Czym jesteś zainteresowany?</label>
+                                <select id="service" name="service">
+                                    <option value="Stworzenie strony internetowej">Stworzenie strony internetowej</option>
+                                    <option value="Testy QA / Audyt">Testy QA / Audyt istniejącej strony</option>
+                                    <option value="Optymalizacja WCAG & SEO">Optymalizacja WCAG & SEO</option>
+                                    <option value="Inne / Współpraca">Inne zapytanie / Współpraca</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Krótki opis projektu</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Opisz swoje wymagania lub założenia projektu..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit" id="submit-btn">Wyślij zapytanie</button>
+                            
+                            <div id="form-message"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer" style="padding: 40px 20px;">
+            <div class="footer-container">
+                <div class="footer-contacts">
+                    <a href="mailto:pawel.skladanowski01@gmail.com" class="footer-link">✉ pawel.skladanowski01@gmail.com</a>
+                    <a href="tel:+48536528948" class="footer-link">📞 +48 536 528 948</a>
+                    <a href="https://www.linkedin.com/in/skladanowski" target="_blank" rel="noopener noreferrer" class="footer-link">🔗 LinkedIn</a>
+                </div>
+                <p class="footer-copyright">© Paweł Składanowski. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Skrypt obsługujący AJAX i przekierowanie -->
+    <script>
+        document.getElementById('ads-contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const form = this;
+            const submitBtn = document.getElementById('submit-btn');
+            const messageDiv = document.getElementById('form-message');
+            
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'Wysyłanie...';
+            messageDiv.className = '';
+            messageDiv.style.display = 'none';
+
+            const formData = new FormData(form);
+
+            fetch('send.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Błąd serwera: ' + response.status);
+                }
+                return response.json();
+            })
+            .then(data => {
+                if (data.status === 'success') {
+                    // Po poprawnym wysłaniu – przekierowanie na podstronę podziękowania
+                    window.location.href = 'dziekuje.html';
+                } else {
+                    messageDiv.className = 'error';
+                    messageDiv.innerText = data.message || 'Wystąpił błąd podczas wysyłania.';
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = 'Wyślij zapytanie';
+                }
+            })
+            .catch(error => {
+                console.error('Błąd:', error);
+                messageDiv.className = 'error';
+                messageDiv.innerText = 'Nie udało się połączyć z serwerem. Upewnij się, że plik send.php znajduje się na serwerze.';
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'Wyślij zapytanie';
+            });
+        });
+    </script>
+
+</body>
+</html>
